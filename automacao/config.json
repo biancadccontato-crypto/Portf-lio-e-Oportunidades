@@ -6,11 +6,19 @@
     "soft-skills": "Soft skills (liderança, comunicação, carreira, oratória, gestão de pessoas)",
     "inovacao": "Inovação (hackathons, desafios de inovação, open innovation, ESG, impacto social)"
   },
-  "tipos": ["evento", "curso", "workshop", "bootcamp", "edital", "bolsa", "hackathon", "premio", "outro"],
+  "tipos": [
+    "evento",
+    "curso",
+    "workshop",
+    "bootcamp",
+    "edital",
+    "bolsa",
+    "hackathon",
+    "premio",
+    "outro"
+  ],
   "foco_geografico": "Brasil (qualquer estado) e oportunidades online abertas a brasileiros, inclusive internacionais",
   "preferencias": "Priorize oportunidades gratuitas ou com bolsa, de instituições confiáveis (universidades, agências de fomento como CNPq/CAPES/FAPs/FINEP, Sebrae, empresas de tecnologia, aceleradoras, governos, ONGs reconhecidas).",
   "max_itens_por_dia": 20,
-  "modelo": "claude-opus-5-5",
-  "esforco": "high",
-  "max_buscas_web": 25
+  "buscas_por_dia": 20
 }

@@ -12,7 +12,6 @@ from zoneinfo import ZoneInfo
 
 RAIZ = Path(__file__).resolve().parent.parent
 DIR_AUTOMACAO = RAIZ / "automacao"
-DIR_PENDENTES = DIR_AUTOMACAO / "pendentes"
 ARQ_CONFIG = DIR_AUTOMACAO / "config.json"
 ARQ_HISTORICO = DIR_AUTOMACAO / "historico.json"
 ARQ_PUBLICADAS = RAIZ / "public" / "data" / "oportunidades.json"

@@ -9,6 +9,7 @@ Uso: python automacao/publicar.py <arquivo_evento.json>
 
 from __future__ import annotations
 
+import base64
 import json
 import re
 import sys
@@ -18,7 +19,7 @@ from pathlib import Path
 from comum import ARQ_HISTORICO, ARQ_PUBLICADAS, RAIZ, data_valida, hoje, ler_json, salvar_json
 
 RE_MARCADO = re.compile(r"^\s*[-*]\s*\[[xX]\].*<!--\s*id:([0-9a-f]+)\s*-->", re.M)
-RE_PENDENTES = re.compile(r"<!--\s*pendentes:([\w./-]+\.json)\s*-->")
+RE_DADOS = re.compile(r"<!--\s*dados:([A-Za-z0-9+/=]+)\s*-->")
 DIAS_APOS_PRAZO = 30  # remove do site oportunidades encerradas há mais que isso
 
 
@@ -38,16 +39,12 @@ def main(caminho_evento: str) -> int:
     corpo = issue.get("body") or ""
     descartar_tudo = issue.get("state_reason") == "not_planned"
 
-    achado = RE_PENDENTES.search(corpo)
+    achado = RE_DADOS.search(corpo)
     if not achado:
-        print("Issue sem referência ao arquivo de pendentes; nada a fazer.")
+        print("Issue sem dados embutidos; nada a fazer.")
         return 0
-    arq_pendentes = (RAIZ / achado.group(1)).resolve()
-    if not arq_pendentes.is_relative_to(RAIZ / "automacao" / "pendentes") or not arq_pendentes.exists():
-        print(f"Arquivo de pendentes inválido ou já processado: {achado.group(1)}")
-        return 0
+    pendentes = json.loads(base64.b64decode(achado.group(1)).decode("utf-8"))
 
-    pendentes = ler_json(arq_pendentes, [])
     aprovados_ids = set() if descartar_tudo else set(RE_MARCADO.findall(corpo))
 
     publicadas = ler_json(ARQ_PUBLICADAS, [])
@@ -71,7 +68,6 @@ def main(caminho_evento: str) -> int:
 
     salvar_json(ARQ_PUBLICADAS, publicadas)
     salvar_json(ARQ_HISTORICO, historico)
-    arq_pendentes.unlink()
 
     print(f"{novos} publicadas, {len(pendentes) - novos} descartadas.")
     resumo = RAIZ / "resumo-publicacao.txt"

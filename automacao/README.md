@@ -6,27 +6,25 @@ e abre uma **Issue** no GitHub com o relatório. Você marca o que aprova, fecha
 aprovados vão para `public/data/oportunidades.json`, que o site lê por categoria.
 
 ```
-07:17 (Brasília)  Pesquisa (Claude + busca na web)
-       │
-       ▼
+Todo dia  Tarefa agendada do Claude Code (usa o seu plano, sem API)
+   │      segue automacao/INSTRUCOES_PESQUISA.md: busca na web e abre a Issue
+   ▼
 Issue "Oportunidades para aprovar: dd/mm/aaaa"   ← você recebe por e-mail
-       │  marque [x] o que aprova e clique em "Close as completed"
-       ▼
-public/data/oportunidades.json  →  site (abas por categoria)
+   │      marque [x] o que aprova e clique em "Close as completed"
+   ▼
+GitHub Actions (grátis) → public/data/oportunidades.json → site (abas por categoria)
 ```
 
-## Configuração (uma vez só)
+## Configuração
 
-1. **Chave da API do Claude**: crie uma chave em <https://platform.claude.com/settings/keys>
-   (é uma conta da Claude Console, separada do claude.ai, cobrada por uso).
-2. No GitHub, abra o repositório → **Settings → Secrets and variables → Actions → New repository
-   secret**. Nome: `ANTHROPIC_API_KEY`, valor: a chave.
-3. **Settings → Actions → General → Workflow permissions**: marque **Read and write permissions**.
-4. Garanta que estes arquivos estejam no branch principal (`main`): agendamentos e gatilhos de
-   Issue do GitHub Actions só rodam a partir do branch principal.
-5. Para testar sem esperar o dia seguinte: aba **Actions → Pesquisa diária de oportunidades →
-   Run workflow**.
-6. Para receber o relatório por e-mail, deixe o repositório como **Watch** (o padrão para o dono).
+1. **Settings → Actions → General → Workflow permissions**: marque **Read and write permissions**
+   (para a publicação gravar o JSON).
+2. Estes arquivos precisam estar no branch principal (`main`): a tarefa agendada começa de um clone
+   do `main`, e o gatilho de publicação do GitHub Actions só roda a partir dele.
+3. A tarefa agendada fica na sua conta do Claude (claude.ai/code → tarefas agendadas), onde dá para
+   pausar, mudar o horário ou rodar na hora. Cada execução consome parte dos limites de uso do seu
+   plano; acompanhe em claude.ai → Settings → Usage.
+4. Para receber o relatório por e-mail, deixe o repositório como **Watch** (o padrão para o dono).
 
 ## Como aprovar
 
@@ -38,33 +36,16 @@ public/data/oportunidades.json  →  site (abas por categoria)
 
 ## Ajustes
 
-Edite `automacao/config.json`:
-
-| Campo | Para que serve |
-|---|---|
-| `categorias` | Categorias do site e o que cada uma abrange (a chave é usada no JSON) |
-| `tipos` | Tipos de oportunidade aceitos |
-| `foco_geografico` / `preferencias` | Orientação da pesquisa |
-| `max_itens_por_dia` | Limite de itens por relatório |
-| `modelo` / `esforco` / `max_buscas_web` | Modelo do Claude, profundidade e nº de buscas (afetam custo) |
-
-O horário fica em `.github/workflows/pesquisa-diaria.yml` (`cron`, em UTC: `17 10 * * *` = 07:17 em Brasília).
-
-## Rodar localmente
-
-```bash
-pip install -r automacao/requirements.txt
-```
-
-```bash
-ANTHROPIC_API_KEY=... python automacao/pesquisar.py
-```
-
-Gera `automacao/pendentes/AAAA-MM-DD.json` e `relatorio.md` (o texto que vira a Issue).
+- `automacao/config.json`: categorias (a chave é usada no JSON), tipos aceitos, foco geográfico,
+  preferências, `max_itens_por_dia` e `buscas_por_dia` (mais buscas = mais uso do plano).
+- `automacao/INSTRUCOES_PESQUISA.md`: o passo a passo que a tarefa agendada segue.
 
 ## Arquivos
 
-- `automacao/pesquisar.py`: pesquisa com Claude (busca e leitura de páginas) e monta o relatório.
-- `automacao/publicar.py`: lê a Issue fechada e publica os itens marcados.
-- `.github/workflows/pesquisa-diaria.yml` e `publicar-aprovados.yml`: agendamento e publicação.
+- `automacao/INSTRUCOES_PESQUISA.md`: instruções da pesquisa diária.
+- `automacao/gerar_relatorio.py`: valida e deduplica os candidatos e monta a Issue (com os dados
+  completos embutidos num comentário oculto).
+- `automacao/publicar.py` + `.github/workflows/publicar-aprovados.yml`: quando a Issue é fechada,
+  publica os itens marcados.
+- `automacao/historico.json`: o que já foi publicado ou descartado (evita repetição).
 - `public/data/oportunidades.json`: dados que o site consome. Veja `docs/INTEGRACAO-SITE.md`.
