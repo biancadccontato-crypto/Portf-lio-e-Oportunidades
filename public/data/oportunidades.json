@@ -1,1 +1,305 @@
-[]
+[
+  {
+    "titulo": "Bootcamp AWS – Cibersegurança (5 mil bolsas)",
+    "organizacao": "DIO e Amazon Web Services (AWS Treina Brasil)",
+    "descricao": "Bootcamp online e gratuito de segurança da informação para iniciantes, do básico à proteção de ambientes na nuvem (Linux, IAM, GuardDuty, KMS), com certificado e projeto para portfólio.",
+    "link": "https://www.dio.me/bootcamp/aws-ciberseguranca",
+    "tipo": "bootcamp",
+    "categorias": [
+      "tecnologia"
+    ],
+    "modalidade": "online",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2026-12-31",
+    "custo": null,
+    "publico_alvo": "Iniciantes sem experiência em segurança da informação",
+    "gratuito": true,
+    "id": "673061a68c",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Brain Algar Startups – chamada de inovação aberta",
+    "organizacao": "Brain (Algar)",
+    "descricao": "Chamada gratuita do hub de inovação da Algar para startups com soluções de tecnologia e negócios.",
+    "link": "https://teletime.com.br/14/12/2026/brain-algar-startups/",
+    "tipo": "edital",
+    "categorias": [
+      "empreendedorismo",
+      "inovacao"
+    ],
+    "modalidade": "online",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-04",
+    "custo": null,
+    "publico_alvo": "Startups",
+    "gratuito": true,
+    "id": "dca27f3b36",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Acelera Oeste – edital para startups",
+    "organizacao": "Itaipu Parquetec e Sismetro",
+    "descricao": "Seleciona duas startups de todo o Brasil para desenvolver soluções tecnológicas no oeste do Paraná, com aporte de até R$ 75 mil cada (R$ 150 mil no total).",
+    "link": "https://abes.org.br/edital-do-itaipu-parquetec-oferece-ate-r-75-mil-para-startups-de-todo-o-brasil-desenvolverem-solucoes-tecnologicas-no-oeste-do-parana/",
+    "tipo": "edital",
+    "categorias": [
+      "empreendedorismo",
+      "inovacao"
+    ],
+    "modalidade": "hibrido",
+    "local": "Foz do Iguaçu, PR",
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-10",
+    "custo": null,
+    "publico_alvo": "Startups de todo o Brasil",
+    "gratuito": true,
+    "id": "2c1d223acb",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Bolsa de pesquisa Relva-Imbuzeiro sobre a Caatinga",
+    "organizacao": "Projeto Relva-Imbuzeiro",
+    "descricao": "Vaga com bolsa de pesquisa sobre a Caatinga; exige mestrado em ciências naturais ou área correlata, com candidatura por e-mail.",
+    "link": "https://www.correio24horas.com.br/educacao/instituto-oferece-bolsas-de-ate-r-14-mil-por-mes-para-pesquisas-sobre-a-caatinga-1226",
+    "tipo": "bolsa",
+    "categorias": [
+      "pesquisa-cientifica"
+    ],
+    "modalidade": "presencial",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-10",
+    "custo": null,
+    "publico_alvo": "Mestres em ciências naturais ou áreas correlatas/interdisciplinares",
+    "gratuito": true,
+    "id": "7feb2f7885",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Programa DNA – 5ª chamada de incubação",
+    "organizacao": "Cietec (Incubadora USP/Ipen)",
+    "descricao": "Chamada de incubação do Programa DNA do Cietec para empresas e projetos de base tecnológica.",
+    "link": "https://agencia.fapesp.br/index.php/cietec-recebe-propostas-para-chamada-de-incubacao-do-programa-dna/59800",
+    "tipo": "edital",
+    "categorias": [
+      "empreendedorismo",
+      "inovacao"
+    ],
+    "modalidade": "presencial",
+    "local": "São Paulo, SP",
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-20",
+    "custo": null,
+    "publico_alvo": "Startups e projetos de base tecnológica",
+    "gratuito": null,
+    "id": "5d85f08f81",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "InovaCAR – programa de inovação aberta para o Cadastro Ambiental Rural",
+    "organizacao": "InovaCAR",
+    "descricao": "Programa de inovação aberta com R$ 990 mil em premiações para soluções tecnológicas voltadas ao Cadastro Ambiental Rural (CAR).",
+    "link": "https://revistacultivar.com.br/noticias/inovacar-abre-selecao-para-projetos-de-inovacao-no-campo",
+    "tipo": "premio",
+    "categorias": [
+      "inovacao",
+      "tecnologia"
+    ],
+    "modalidade": "online",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-22",
+    "custo": null,
+    "publico_alvo": null,
+    "gratuito": true,
+    "id": "eb49539ad7",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Comunicar Ciência – bolsas para universitários em divulgação científica",
+    "organizacao": "FAPESP e Canal Futura (Fundação Roberto Marinho)",
+    "descricao": "Seleciona 150 propostas de divulgação científica de estudantes de graduação de qualquer área, com bolsa; resultados em março de 2027.",
+    "link": "https://jornal.usp.br/?p=1073012",
+    "tipo": "bolsa",
+    "categorias": [
+      "pesquisa-cientifica",
+      "soft-skills"
+    ],
+    "modalidade": "online",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-22",
+    "custo": null,
+    "publico_alvo": "Estudantes de graduação de qualquer área",
+    "gratuito": true,
+    "id": "52da540eca",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Mapeamento de redes de mulheres empreendedoras do MS",
+    "organizacao": "Sebrae/MS",
+    "descricao": "Chamamento gratuito para mapear comunidades, associações e grupos de mulheres empreendedoras de Mato Grosso do Sul e fortalecer o ecossistema de empreendedorismo feminino.",
+    "link": "https://acritica.net/economia/sebrae-ms-mapa-redes-mulheres-empreendedoras-inscricoes-2027/",
+    "tipo": "outro",
+    "categorias": [
+      "empreendedorismo"
+    ],
+    "modalidade": "online",
+    "local": "Mato Grosso do Sul",
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-22",
+    "custo": null,
+    "publico_alvo": "Redes, associações e grupos organizados de mulheres em MS",
+    "gratuito": true,
+    "id": "1b4f86d8b3",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Hitachi Energy Innovation Challenge 2027",
+    "organizacao": "Hitachi Energy",
+    "descricao": "Desafio global para empresas com produto no mercado desenvolverem soluções de projeto, fabricação e inspeção de transformadores, com apoio para prototipagem e final no 1º semestre de 2027.",
+    "link": "https://www.hitachienergy.com/br/pt/news-and-events/press-releases/2026/12/hitachi-energy-launches-global-innovation-challenge-to-accelerate-solutions-for-a-more-sustainable-energy-future",
+    "tipo": "premio",
+    "categorias": [
+      "inovacao",
+      "tecnologia"
+    ],
+    "modalidade": "online",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-31",
+    "custo": null,
+    "publico_alvo": "Empresas formalmente constituídas com produto no mercado",
+    "gratuito": true,
+    "id": "2d5478b6a3",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "II Congresso Internacional Novas Abordagens em Saúde Mental nas Organizações e NR-01 – submissão de trabalhos",
+    "organizacao": "Doity (organização do congresso)",
+    "descricao": "Congresso sobre saúde mental no trabalho e riscos psicossociais (NR-01), com submissão de trabalhos científicos em português.",
+    "link": "https://doity.com.br/ii-congresso-internacional-novas-abordagens-em-saude-mental-nas-organizacoes-e-nr-01-riscos-psicosso/artigos",
+    "tipo": "evento",
+    "categorias": [
+      "pesquisa-cientifica",
+      "soft-skills"
+    ],
+    "modalidade": "online",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-01-31",
+    "custo": null,
+    "publico_alvo": "Pesquisadores e profissionais de saúde, RH e gestão",
+    "gratuito": null,
+    "id": "b8c2566c20",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Chamada CNPq/MCTI nº 36/2026 – cursos de curta duração em biodiversidade (CFBBA)",
+    "organizacao": "CNPq / MCTI",
+    "descricao": "Apoio a cursos de curta duração em biodiversidade, para instituições do Amapá, Amazonas, Pará ou Roraima.",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamadapublica362026_CFBBA.pdf",
+    "tipo": "edital",
+    "categorias": [
+      "pesquisa-cientifica"
+    ],
+    "modalidade": "presencial",
+    "local": "AP, AM, PA ou RR",
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-02-12",
+    "custo": null,
+    "publico_alvo": "Pesquisadores vinculados a instituições do AP, AM, PA ou RR",
+    "gratuito": true,
+    "id": "197cacae43",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Chamada MCTI/CNPq/ANR nº 32/2026 – projetos conjuntos Brasil–França",
+    "organizacao": "CNPq / MCTI / Agence Nationale de la Recherche",
+    "descricao": "Financia projetos de pesquisa conjuntos entre grupos brasileiros e franceses.",
+    "link": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+    "tipo": "edital",
+    "categorias": [
+      "pesquisa-cientifica"
+    ],
+    "modalidade": "hibrido",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2027-03-31",
+    "custo": null,
+    "publico_alvo": "Pesquisadores brasileiros com parceiros na França",
+    "gratuito": true,
+    "id": "48e1abc27a",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Web Summit Rio 2027",
+    "organizacao": "Web Summit",
+    "descricao": "Conferência de tecnologia, IA, startups e inovação no Riocentro, com programação para desenvolvedores e empreendedores.",
+    "link": "https://rio.websummit.com/pt-br/developers",
+    "tipo": "evento",
+    "categorias": [
+      "tecnologia",
+      "empreendedorismo"
+    ],
+    "modalidade": "presencial",
+    "local": "Rio de Janeiro, RJ",
+    "data_inicio": "2027-06-14",
+    "data_fim": "2027-06-17",
+    "prazo_inscricao": null,
+    "custo": "Ingresso pago",
+    "publico_alvo": "Desenvolvedores, empreendedores e investidores",
+    "gratuito": false,
+    "id": "dddfbc18a4",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  },
+  {
+    "titulo": "Deep Tech Summit 2027",
+    "organizacao": "Deep Tech Summit",
+    "descricao": "Evento sobre tecnologias profundas (deep tech), pesquisa aplicada e inovação, em São Paulo.",
+    "link": "https://doity.com.br/deep-tech-summit-2027",
+    "tipo": "evento",
+    "categorias": [
+      "tecnologia",
+      "inovacao"
+    ],
+    "modalidade": "presencial",
+    "local": "São Paulo, SP",
+    "data_inicio": "2027-09-22",
+    "data_fim": "2027-09-23",
+    "prazo_inscricao": null,
+    "custo": null,
+    "publico_alvo": null,
+    "gratuito": null,
+    "id": "e85e75c0d7",
+    "encontrado_em": "2026-12-20",
+    "publicado_em": "2026-12-20"
+  }
+]
