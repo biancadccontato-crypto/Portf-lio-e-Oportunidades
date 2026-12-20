@@ -9,3 +9,9 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
+
+## Automação de oportunidades
+
+Pesquisa diária de eventos, cursos, workshops, bootcamps e editais, com aprovação por Issue e
+publicação no site. Configuração e uso: [`automacao/README.md`](automacao/README.md).
+Integração com o site: [`docs/INTEGRACAO-SITE.md`](docs/INTEGRACAO-SITE.md).
