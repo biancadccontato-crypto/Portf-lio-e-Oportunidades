@@ -1,5 +1,30 @@
 [
   {
+    "titulo": "4 cursos gratuitos de tecnologia com certificado Cisco",
+    "organizacao": "ACATE e Cisco Networking Academy",
+    "tipo": "curso",
+    "categorias": [
+      "tecnologia",
+      "inovacao"
+    ],
+    "descricao": "Quatro cursos online e introdutórios, de 6 horas cada, em inteligência artificial, cibersegurança, ciência de dados e IoT. Você estuda no seu ritmo e recebe certificado e distintivo digital da Cisco.",
+    "descricao_completa": "Quer conhecer uma área nova da tecnologia sem gastar nada? A ACATE, em parceria com a Cisco Networking Academy, está com inscrições abertas para quatro cursos introdutórios.\n\n## O que você vai estudar\n\n- **Introdução à IA Moderna:** criação de prompts, visão computacional e tradução automática.\n- **Introdução à Cibersegurança:** fundamentos de segurança digital e caminhos de atuação.\n- **Introdução à Ciência de Dados:** conceitos básicos e usos em diferentes setores.\n- **Introdução à IoT e à Transformação Digital:** como dispositivos conectados geram oportunidades de negócio.\n\n## Como funciona\n\n- Online e no seu ritmo\n- 6 horas por curso\n- Certificado e distintivo digital da Cisco\n- Gratuito\n\n## Quem pode participar\n\nPessoas de todo o Brasil que querem começar ou ampliar seus conhecimentos em tecnologia.\n\n## Como se inscrever\n\nAcesse a página de Formação de Talentos da ACATE e escolha o curso. As inscrições vão até 30/12/2026.",
+    "modalidade": "online",
+    "link": "https://sc.acate.com.br/vp-talentos-acate/#rd-section-mcc8d1lv",
+    "imagem_alt": "Capa com o texto 4 cursos de tecnologia gratuitos, online, com certificado Cisco",
+    "local": null,
+    "data_inicio": null,
+    "data_fim": null,
+    "prazo_inscricao": "2026-12-30",
+    "gratuito": true,
+    "custo": null,
+    "publico_alvo": "Iniciantes e profissionais que querem ampliar conhecimentos em tecnologia",
+    "imagem": "capas/50d0bcbaad.png",
+    "id": "50d0bcbaad",
+    "encontrado_em": "2026-12-29",
+    "publicado_em": "2026-12-29"
+  },
+  {
     "titulo": "Bootcamp AWS – Cibersegurança (5 mil bolsas)",
     "organizacao": "DIO e Amazon Web Services (AWS Treina Brasil)",
     "descricao": "Bootcamp online e gratuito de segurança da informação para iniciantes, do básico à proteção de ambientes na nuvem (Linux, IAM, GuardDuty, KMS), com certificado e projeto para portfólio.",
